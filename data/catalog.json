@@ -1,0 +1,353 @@
+{
+ "uses": {
+  "cafe": {
+   "name": "Café",
+   "floor": "#d9a77a",
+   "plan": "#f6dfb0"
+  },
+  "parking": {
+   "name": "Motorbike parking",
+   "floor": "#b9b5ae",
+   "plan": "#dfe3e8"
+  },
+  "rental": {
+   "name": "Room for rent",
+   "floor": "#c9b28d",
+   "plan": "#e8dcf0"
+  },
+  "living": {
+   "name": "Living room",
+   "floor": "#c59a6a",
+   "plan": "#f3e6c8"
+  },
+  "bedroom": {
+   "name": "Bedroom",
+   "floor": "#b4875a",
+   "plan": "#d9ead3"
+  },
+  "corridor": {
+   "name": "Corridor",
+   "floor": "#d8cfc0",
+   "plan": "#ffffff"
+  },
+  "hall": {
+   "name": "Stair hall",
+   "floor": "#d8cfc0",
+   "plan": "#faf6ef"
+  },
+  "kitchen": {
+   "name": "Kitchen",
+   "floor": "#d7d2c7",
+   "plan": "#fbe1d4"
+  },
+  "bath": {
+   "name": "Bathroom",
+   "floor": "#b9d0d9",
+   "plan": "#cfe6f3"
+  },
+  "study": {
+   "name": "Study",
+   "floor": "#a97d52",
+   "plan": "#e4e0f4"
+  },
+  "terrace": {
+   "name": "Rooftop garden",
+   "floor": "#86a95f",
+   "plan": "#cfe8c4"
+  },
+  "other": {
+   "name": "Other",
+   "floor": "#d0c8bb",
+   "plan": "#eeeeee"
+  }
+ },
+ "furniture": {
+  "bedDouble": {
+   "name": "Double bed",
+   "w": 1.6,
+   "d": 2,
+   "h": 0.9
+  },
+  "bedSingle": {
+   "name": "Single bed",
+   "w": 1,
+   "d": 2,
+   "h": 0.9
+  },
+  "bedside": {
+   "name": "Bedside table",
+   "w": 0.45,
+   "d": 0.4,
+   "h": 0.5
+  },
+  "wardrobe": {
+   "name": "Wardrobe",
+   "w": 1.2,
+   "d": 0.6,
+   "h": 2
+  },
+  "sofa": {
+   "name": "Sofa",
+   "w": 2,
+   "d": 0.85,
+   "h": 0.8
+  },
+  "armchair": {
+   "name": "Armchair",
+   "w": 0.85,
+   "d": 0.85,
+   "h": 0.8
+  },
+  "coffeeTable": {
+   "name": "Coffee table (rectangular)",
+   "w": 1.1,
+   "d": 0.55,
+   "h": 0.42
+  },
+  "tvUnit": {
+   "name": "TV and cabinet",
+   "w": 1.6,
+   "d": 0.4,
+   "h": 0.5
+  },
+  "bookshelf": {
+   "name": "Bookshelf",
+   "w": 0.9,
+   "d": 0.32,
+   "h": 1.9
+  },
+  "desk": {
+   "name": "Desk",
+   "w": 1.2,
+   "d": 0.6,
+   "h": 0.75
+  },
+  "chair": {
+   "name": "Chair",
+   "w": 0.45,
+   "d": 0.45,
+   "h": 0.85
+  },
+  "dining": {
+   "name": "Dining table and 4 chairs",
+   "w": 1.2,
+   "d": 0.75,
+   "h": 0.75
+  },
+  "kitchenCounter": {
+   "name": "Kitchen counter (sink and hob)",
+   "w": 2.4,
+   "d": 0.6,
+   "h": 0.85
+  },
+  "fridge": {
+   "name": "Fridge",
+   "w": 0.7,
+   "d": 0.7,
+   "h": 1.8
+  },
+  "washer": {
+   "name": "Washing machine",
+   "w": 0.6,
+   "d": 0.6,
+   "h": 0.85
+  },
+  "cafeTable": {
+   "name": "Café table and 2 stools",
+   "w": 0.6,
+   "d": 0.6,
+   "h": 0.75
+  },
+  "cafeCounter": {
+   "name": "Café bar counter",
+   "w": 2.2,
+   "d": 0.6,
+   "h": 1.05
+  },
+  "motorbike": {
+   "name": "Motorbike",
+   "w": 1.85,
+   "d": 0.7,
+   "h": 1.1
+  },
+  "wc": {
+   "name": "Toilet",
+   "w": 0.4,
+   "d": 0.68,
+   "h": 0.78
+  },
+  "basin": {
+   "name": "Wash basin",
+   "w": 0.55,
+   "d": 0.45,
+   "h": 0.85
+  },
+  "showerTray": {
+   "name": "Shower area",
+   "w": 0.9,
+   "d": 0.9,
+   "h": 2
+  },
+  "planter": {
+   "name": "Planter box",
+   "w": 1.2,
+   "d": 0.45,
+   "h": 0.45
+  },
+  "treePot": {
+   "name": "Small tree in a pot",
+   "w": 0.55,
+   "d": 0.55,
+   "h": 2
+  },
+  "plant": {
+   "name": "Pot plant",
+   "w": 0.4,
+   "d": 0.4,
+   "h": 0.9
+  },
+  "bench": {
+   "name": "Garden bench",
+   "w": 1.4,
+   "d": 0.42,
+   "h": 0.45
+  },
+  "rug": {
+   "name": "Rug",
+   "w": 2,
+   "d": 1.4,
+   "h": 0.01
+  }
+ },
+ "electric": {
+  "socket": {
+   "name": "Wall socket (double)",
+   "z": 0.4,
+   "watts": 100,
+   "pf": 1
+  },
+  "switch": {
+   "name": "Light switch",
+   "z": 1.3,
+   "watts": 0,
+   "pf": 1
+  },
+  "light": {
+   "name": "Ceiling light",
+   "z": "ceil",
+   "watts": 18,
+   "pf": 1
+  },
+  "fan": {
+   "name": "Ceiling fan",
+   "z": "ceil",
+   "watts": 65,
+   "pf": 0.9
+  },
+  "ac": {
+   "name": "Air conditioner (indoor unit)",
+   "z": "high",
+   "watts": 900,
+   "pf": 0.85
+  },
+  "heater": {
+   "name": "Instant water heater",
+   "z": 1.6,
+   "watts": 4500,
+   "pf": 1
+  },
+  "pump": {
+   "name": "Water pump socket",
+   "z": 0.4,
+   "watts": 750,
+   "pf": 0.8
+  },
+  "panel": {
+   "name": "Breaker panel",
+   "z": 1.5,
+   "watts": 0,
+   "pf": 1
+  },
+  "meter": {
+   "name": "Electricity meter",
+   "z": 2.2,
+   "watts": 0,
+   "pf": 1
+  }
+ },
+ "water": {
+  "tank": {
+   "name": "Water tank (stainless)",
+   "z": 0
+  },
+  "pump": {
+   "name": "Booster pump",
+   "z": 0.2
+  },
+  "mains": {
+   "name": "City water meter",
+   "z": 0.3
+  },
+  "tap": {
+   "name": "Tap",
+   "z": 0.6,
+   "flow": 0.2
+  },
+  "sink": {
+   "name": "Sink tap",
+   "z": 0.95,
+   "flow": 0.15
+  },
+  "basin": {
+   "name": "Basin tap",
+   "z": 0.95,
+   "flow": 0.1
+  },
+  "shower": {
+   "name": "Shower",
+   "z": 2,
+   "flow": 0.15
+  },
+  "wc": {
+   "name": "Toilet cistern",
+   "z": 0.35,
+   "flow": 0.1
+  },
+  "washer": {
+   "name": "Washing machine tap",
+   "z": 0.9,
+   "flow": 0.15
+  },
+  "drain": {
+   "name": "Floor drain",
+   "z": 0
+  }
+ },
+ "cableAmps": {
+  "4": 30,
+  "6": 38,
+  "10": 52,
+  "1.5": 16,
+  "2.5": 22
+ },
+ "circuitColours": [
+  "#e8590c",
+  "#1971c2",
+  "#2f9e44",
+  "#c2255c",
+  "#7048e8",
+  "#f08c00",
+  "#0c8599",
+  "#5c940d",
+  "#862e9c",
+  "#d6336c",
+  "#495057",
+  "#a61e4d"
+ ],
+ "pipeInnerDiameter": {
+  "20": 0.0162,
+  "25": 0.0204,
+  "32": 0.026,
+  "40": 0.0326
+ }
+}

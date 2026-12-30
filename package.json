@@ -1,0 +1,15 @@
+{
+  "name": "accomodation-model",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corner House Model: a 3D model of a three-storey corner tube house, with furniture, wiring, plumbing and a sun-heat view. A PWA for GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"tests/*.test.mjs\"",
+    "test:fast": "node --test tests/unit.test.mjs tests/files.test.mjs",
+    "serve": "node -e \"import('./tests/server.mjs').then(m => m.startServer(8080)).then(s => console.log('Open ' + s.url))\""
+  },
+  "devDependencies": {
+    "puppeteer": "^26.0.0"
+  }
+}

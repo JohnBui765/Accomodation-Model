@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Corner House Model</title>
+<meta name="description" content="An editable 3D model of a corner tube house: floor plan editor, furniture, wiring and water checks, and how the sun heats each wall and roof.">
+<meta name="theme-color" content="#7a2e1c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="House Model">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-startup-image" media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash-640x1136.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash-750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="icons/splash-828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="icons/splash-1320x2868.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="band top">
+  <div class="wrap">
+    <h1>Corner House Model</h1>
+    <p>A corner tube house on a T junction: a café on the ground floor open to the highway and the side road, two bedrooms, a kitchen and living room on floor 2, a study and a rooftop garden on floor 3. Edit any room, piece of furniture, socket or pipe on the floor plan, and the model, the wiring and the water pressures update as you go.</p>
+    <p class="note">Every size is a placeholder (orange) until you type the real number and tick it as measured. Thermal, electric and water figures are typical values for checking ideas, not an engineer's design.</p>
+  </div>
+</header>
+
+<div id="messages" aria-live="polite"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<main class="app">
+  <section class="view" id="view" aria-label="3D model of the house. Use the Edit plan tab to change it with the keyboard.">
+    <div class="labels" id="labels"></div>
+    <svg class="compass" viewBox="-32 -32 64 64" aria-hidden="true"><circle r="30" fill="rgba(255,255,255,.88)" stroke="#1b1a18" stroke-width="1.5"/><g id="needle"><path d="M0-24 L7 2 L0-3 L-7 2Z" fill="#c81e1e"/><path d="M0 24 L7 2 L0 7 L-7 2Z" fill="#1b1a18"/><text y="-12" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" font-family="Inter,sans-serif">N</text></g></svg>
+    <div class="legend" id="legend"><b id="legT">Sun heat absorbed now</b><div class="bar"></div><div class="ends"><span>0</span><span id="legMax">600 W/m²</span></div></div>
+    <div class="hint" id="hint">Drag to rotate · right-drag to pan · scroll to zoom · click anything to select it</div>
+    <div class="status" id="status" role="status">Loading the 3D model…</div>
+  </section>
+
+  <aside class="side">
+    <div class="tabs" role="tablist" aria-label="Screens">
+      <button role="tab" id="tab-view" aria-controls="pane-view" data-t="view" aria-selected="true">View</button>
+      <button role="tab" id="tab-edit" aria-controls="pane-edit" data-t="edit">Edit plan</button>
+      <button role="tab" id="tab-elec" aria-controls="pane-elec" data-t="elec">Electric</button>
+      <button role="tab" id="tab-water" aria-controls="pane-water" data-t="water">Water</button>
+      <button role="tab" id="tab-part" aria-controls="pane-part" data-t="part">Part info</button>
+    </div>
+
+    <div class="pane on" id="pane-view" role="tabpanel" aria-labelledby="tab-view">
+      <div class="grp"><div class="lbl"><span>Floors shown</span></div>
+        <div class="seg" id="lvl" role="group" aria-label="Floors shown"><button data-v="0">Ground</button><button data-v="1">+ Floor 2</button><button data-v="2">+ Floor 3</button><button data-v="3">+ Roof</button></div></div>
+      <div class="grp"><div class="lbl"><label for="exp">Pull floors apart</label><span id="expV">0 m</span></div>
+        <input type="range" id="exp" min="0" max="4" step="0.1" value="0"></div>
+      <div class="grp checks" id="shows">
+        <label><input type="checkbox" data-s="furn" checked> Furniture</label>
+        <label><input type="checkbox" data-s="elec" checked> Electric</label>
+        <label><input type="checkbox" data-s="water" checked> Water</label>
+        <label><input type="checkbox" data-s="xray"> See-through walls</label>
+        <label><input type="checkbox" data-s="nb" checked> Neighbours</label>
+        <label><input type="checkbox" data-s="lab" checked> Room labels</label>
+      </div>
+      <div class="grp row2">
+        <div><div class="lbl"><label for="month">Month</label></div>
+          <select id="month"><option value="0">January</option><option value="2">March</option><option value="3">April (hottest)</option><option value="4">May</option><option value="5">June</option><option value="8">September</option><option value="11">December</option></select></div>
+        <div><div class="lbl"><span>Heat view</span></div>
+          <div class="seg heatseg" id="heat" role="group" aria-label="Heat view"><button data-v="off">Off</button><button data-v="now">Now</button><button data-v="day">Day</button></div></div>
+      </div>
+      <div class="grp"><div class="lbl"><label for="hour">Sun time</label><span id="hourV"></span></div>
+        <div class="timeRow"><button class="btn" id="play" aria-pressed="false">Play</button><input type="range" id="hour" min="6" max="18" step="0.25" value="16"></div>
+        <div class="muted" id="sunread"></div></div>
+      <div class="card" id="orient"></div>
+      <div class="card"><h3>Camera</h3><div class="seg" id="cams"><button data-c="corner">Street corner</button><button data-c="top">From above</button><button data-c="side">Side road</button><button data-c="back">Back</button></div></div>
+    </div>
+
+    <div class="pane" id="pane-edit" role="tabpanel" aria-labelledby="tab-edit">
+      <div class="lbl"><span>Floor you are editing</span><span id="undoBox"><button class="btn sm" id="undo" title="Undo (Ctrl+Z)">Undo</button> <button class="btn sm" id="redo" title="Redo (Ctrl+Y)">Redo</button></span></div>
+      <div class="seg" id="efloor" role="group" aria-label="Floor you are editing"><button data-v="0">Ground</button><button data-v="1">Floor 2</button><button data-v="2">Floor 3</button><button data-v="3">Roof</button></div>
+      <div class="tool">
+        <select id="addSel" aria-label="Add an item"></select>
+        <button class="btn sm pri" id="addBtn">Add</button>
+        <button class="btn sm" id="zoomOut" aria-label="Zoom plan out">−</button><button class="btn sm" id="zoomIn" aria-label="Zoom plan in">+</button>
+      </div>
+      <label class="sr" for="itemList">Items on this floor</label>
+      <select id="itemList"></select>
+      <div class="planBox" id="planBox"><svg id="plan" tabindex="0" role="application" aria-label="Floor plan. Choose an item from the list above, then use the arrow keys to move it."></svg></div>
+      <p class="muted">Drag to move. Drag a room's corner dots to resize. Arrow keys nudge 5 cm, R rotates, Delete removes. Sockets, switches and taps snap to the nearest wall.</p>
+      <div class="card" id="propsCard"></div>
+      <div class="card"><h3>Sizes still to measure</h3><p class="muted" id="todoSum"></p><ul class="todo" id="todo"></ul></div>
+      <div class="card"><h3>Save and share</h3>
+        <p class="muted">Changes save on this device by themselves. Back up to a file to keep a copy or to move to another device.</p>
+        <div class="seg"><button class="btn sm" id="exportBtn">Back up to a file</button><button class="btn sm" id="importBtn">Load a backup file</button><button class="btn sm" id="copyBtn">Copy or paste text</button><button class="btn sm dng" id="resetBtn">Reset to first guess</button></div>
+        <input type="file" id="importFile" accept=".json,application/json" hidden>
+        <p class="muted" id="saveMsg" role="status"></p>
+      </div>
+    </div>
+
+    <div class="pane" id="pane-elec" role="tabpanel" aria-labelledby="tab-elec"></div>
+    <div class="pane" id="pane-water" role="tabpanel" aria-labelledby="tab-water"></div>
+    <div class="pane" id="pane-part" role="tabpanel" aria-labelledby="tab-part"><div class="props" id="props"></div><div class="grp"><div class="lbl"><span>Building parts</span></div><div class="seg" id="browser"></div></div></div>
+  </aside>
+</main>
+
+<section class="band">
+  <div class="wrap chartWrap">
+    <div>
+      <h2 id="chartH">Sunlight on each outside surface</h2>
+      <p class="sub" id="chartSub"></p>
+      <svg id="chart" role="img" aria-label="Sunlight on roof and walls by hour"></svg>
+    </div>
+    <div>
+      <h2>Why the house stays hot after dark</h2>
+      <div id="why"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band"><div class="wrap"><h2>Words you'll meet</h2><div class="gloss" id="gloss"></div></div></section>
+
+<section class="band about"><div class="wrap cols">
+  <div><h2>What this model is</h2><p>An illustration built from a spoken description, not a survey. Sun positions are worked out for Ho Chi Minh City (latitude 10.8° N) on a clear day. Wire sizes, breaker ratings, pipe friction and pump figures use common rules of thumb (230 V single phase, copper cable, PPR pipe). Ask a licensed electrician or plumber before changing anything real.</p></div>
+  <div><h2>How to make it match the real house</h2><ul>
+    <li>Start with the lot width and depth and the three floor heights in Edit plan → Site.</li>
+    <li>Then each room's start (from the neighbour wall and from the highway), width and depth. Tick each one as measured.</li>
+    <li>Add the real windows, then furniture, sockets and taps where they really are.</li>
+    <li>Back up to a file whenever you finish a session.</li></ul></div>
+</div></section>
+<footer class="band about"><div class="wrap"><p class="muted"><span id="ver"></span> · Works offline once opened. Built with three.js (MIT licence).</p></div></footer>
+
+<dialog id="dlg"><h3>Layout as text</h3><p class="muted">Copy this text to keep it, or paste a layout here and press Load.</p><label class="sr" for="dlgText">Layout text</label><textarea id="dlgText" spellcheck="false"></textarea><div class="seg" style="margin-top:10px;justify-content:flex-end"><button class="btn sm" id="dlgCopy">Copy</button><button class="btn sm pri" id="dlgLoad">Load</button><button class="btn sm" id="dlgClose">Close</button></div><p class="muted" id="dlgMsg" role="status"></p></dialog>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+ {
+  "term": "thermal mass",
+  "ipa": "ˈθɜːml mæs",
+  "text": "The ability of heavy materials such as brick and concrete to soak up heat and release it slowly."
+ },
+ {
+  "term": "U-value",
+  "ipa": "ˈjuː ˌvæljuː",
+  "text": "How much heat passes through one square metre of a wall or roof for each degree of difference. Lower is better."
+ },
+ {
+  "term": "irradiance",
+  "ipa": "ɪˈreɪdiəns",
+  "text": "The power of sunlight falling on a surface, in watts per square metre."
+ },
+ {
+  "term": "parapet",
+  "ipa": "ˈpærəpɪt",
+  "text": "A low wall along the edge of a roof or terrace."
+ },
+ {
+  "term": "circuit breaker",
+  "ipa": "ˈsɜːkɪt ˌbreɪkə",
+  "text": "A switch in the panel that cuts power when a circuit carries too much current. Vietnamese: CB or aptomat."
+ },
+ {
+  "term": "ampacity",
+  "ipa": "æmˈpæsəti",
+  "text": "The most current a cable can carry without overheating."
+ },
+ {
+  "term": "diversity factor",
+  "ipa": "daɪˈvɜːsəti ˌfæktə",
+  "text": "The share of a circuit's appliances that are usually on at the same time."
+ },
+ {
+  "term": "voltage drop",
+  "ipa": "ˈvəʊltɪdʒ drɒp",
+  "text": "Voltage lost along a long or thin cable. Lights dim and motors struggle when it is large."
+ },
+ {
+  "term": "static head",
+  "ipa": "ˈstætɪk hed",
+  "text": "The height of water above a tap. Every 10 metres gives about 1 bar of pressure."
+ },
+ {
+  "term": "friction loss",
+  "ipa": "ˈfrɪkʃn lɒs",
+  "text": "Pressure lost as water rubs along the inside of a pipe. It grows quickly with flow."
+ },
+ {
+  "term": "riser",
+  "ipa": "ˈraɪzə",
+  "text": "A vertical pipe or cable route that runs up through the floors."
+ },
+ {
+  "term": "soil stack",
+  "ipa": "ˈsɔɪl stæk",
+  "text": "The main vertical drain pipe that carries waste water down and out of the house."
+ },
+ {
+  "term": "cistern",
+  "ipa": "ˈsɪstən",
+  "text": "The tank behind a toilet that holds the water for one flush."
+ },
+ {
+  "term": "placeholder",
+  "ipa": "ˈpleɪshəʊldə",
+  "text": "A value put in for now, to be replaced by the real one later."
+ }
+]

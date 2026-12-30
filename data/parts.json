@@ -1,0 +1,283 @@
+{
+ "roofSlab": {
+  "name": "Study roof slab",
+  "vn": "Mái bằng bê tông",
+  "cat": "Roof",
+  "type": "Flat reinforced concrete roof over the study",
+  "color": "#b7765a",
+  "abs": 0.7,
+  "layers": [
+   "Cement tile or screed, 30 mm",
+   "Waterproof membrane",
+   "Reinforced concrete, 120 mm",
+   "Ceiling plaster, 15 mm"
+  ],
+  "u": "about 3.0 W/m²K (no insulation)",
+  "lag": "about 4 hours",
+  "heat": "In March to May the sun passes almost straight overhead, so this slab takes about 8 kWh of sun per square metre each day, two to three times any wall. The concrete stores it and keeps passing it down into the study for hours after sunset.",
+  "fix": "White reflective coating, insulation boards on top, a ventilated second roof (mái tôn cách nhiệt) or a planted roof."
+ },
+ "terraceSlab": {
+  "name": "Garden terrace",
+  "vn": "Sân thượng, vườn trên mái",
+  "cat": "Roof",
+  "type": "Concrete slab with tiles, planters on top; it is the ceiling of floor 2",
+  "color": "#cfc0a6",
+  "abs": 0.65,
+  "layers": [
+   "Tiles or planter soil",
+   "Screed and waterproofing",
+   "Reinforced concrete, 120 mm",
+   "Ceiling plaster (floor 2 below)"
+  ],
+  "u": "about 3.0 W/m²K",
+  "lag": "about 4 hours",
+  "heat": "This is the roof of the living room and the front bedroom. Bare tiles here heat up like the study roof, and the heat reaches floor 2 in the evening. Soil and plants shade the slab and cool it by evaporation.",
+  "fix": "More soil and plant cover, a pergola or shade sail, pale tiles."
+ },
+ "frontWall": {
+  "name": "Highway facade",
+  "vn": "Tường mặt tiền (tường 20)",
+  "cat": "Walls",
+  "type": "200 mm clay brick, plastered and painted",
+  "color": "#efe3c8",
+  "abs": 0.45,
+  "layers": [
+   "Paint and plaster, 20 mm",
+   "Hollow clay brick, 200 mm",
+   "Plaster, 15 mm"
+  ],
+  "u": "about 2.0 W/m²K",
+  "lag": "about 6–8 hours",
+  "heat": "Facing about 107° (east-south-east), it takes strong sun from 6 to 11 am and none in the afternoon. By evening most of that morning heat has already passed through, so this wall is not the main evening problem.",
+  "fix": "Morning sun on glass here is still worth shading with blinds or an awning."
+ },
+ "roadWall": {
+  "name": "Side-road wall",
+  "vn": "Tường hông giáp hẻm",
+  "cat": "Walls",
+  "type": "200 mm clay brick, plastered",
+  "color": "#eadcc2",
+  "abs": 0.5,
+  "layers": [
+   "Paint and plaster, 20 mm",
+   "Clay brick, 200 mm",
+   "Plaster, 15 mm"
+  ],
+  "u": "about 2.0 W/m²K",
+  "lag": "about 6–8 hours",
+  "heat": "Facing roughly south-south-west, it takes afternoon sun, most of all from November to February when the sun is low in the south. Heat absorbed at 3 pm reaches the corridor and rooms behind it late in the evening.",
+  "fix": "Pale paint, climbing plants on a trellis, vertical fins or openwork blocks in front of the windows."
+ },
+ "rearWall": {
+  "name": "Back wall",
+  "vn": "Tường hậu",
+  "cat": "Walls",
+  "type": "200 mm clay brick, plastered",
+  "color": "#e8ddcc",
+  "abs": 0.55,
+  "layers": [
+   "Plaster, 15 mm",
+   "Clay brick, 200 mm",
+   "Plaster, 15 mm"
+  ],
+  "u": "about 2.0 W/m²K",
+  "lag": "about 6–8 hours",
+  "heat": "Facing about 287° (west-north-west), this wall takes the strongest late-afternoon sun in the hot months, about 650 W/m² at 4 pm in April, if nothing behind the house shades it. That heat reaches the rental room, kitchen and study around 8 pm to midnight.",
+  "fix": "If it is exposed: pale paint, a ventilated cladding layer, or shading the windows from outside."
+ },
+ "partyWall": {
+  "name": "Shared wall with neighbours",
+  "vn": "Tường chung",
+  "cat": "Walls",
+  "type": "100–200 mm clay brick against the neighbour",
+  "color": "#d9d0c4",
+  "abs": 0.6,
+  "layers": [
+   "Plaster, 15 mm",
+   "Clay brick",
+   "Plaster, 15 mm"
+  ],
+  "u": "about 2–3 W/m²K",
+  "lag": "about 3–6 hours",
+  "heat": "Where the neighbour stands against it, this wall stays in shade. Any part above the neighbour roof is open to the sun.",
+  "fix": "Paint exposed upper parts white."
+ },
+ "intWall": {
+  "name": "Partition wall",
+  "vn": "Tường ngăn (tường 10)",
+  "cat": "Walls",
+  "type": "100 mm clay brick, plastered both sides",
+  "color": "#f5f1ea",
+  "abs": 0.5,
+  "layers": [
+   "Plaster, 15 mm",
+   "Clay brick, 100 mm",
+   "Plaster, 15 mm"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "Inside walls store heat and give it back at night, like the slabs.",
+  "fix": "—"
+ },
+ "parapet": {
+  "name": "Terrace parapet",
+  "vn": "Lan can sân thượng",
+  "cat": "Walls",
+  "type": "100 mm brick, about 1 m high",
+  "color": "#e6dccd",
+  "abs": 0.55,
+  "layers": [
+   "Plaster",
+   "Clay brick, 100 mm",
+   "Plaster"
+  ],
+  "u": "about 3.0 W/m²K",
+  "lag": "about 3 hours",
+  "heat": "Shades a strip of the terrace early and late in the day, but blocks breezes.",
+  "fix": "Openwork ventilation blocks (gạch thông gió) let air through."
+ },
+ "glass": {
+  "name": "Glass doors and windows",
+  "vn": "Cửa kính khung nhôm",
+  "cat": "Windows",
+  "type": "Aluminium frame, single clear glass 5 mm",
+  "color": "#8fc3dc",
+  "abs": 0.8,
+  "glass": true,
+  "layers": [
+   "Single clear glass, 5 mm",
+   "Aluminium frame"
+  ],
+  "u": "about 5.8 W/m²K",
+  "lag": "none",
+  "heat": "Single clear glass lets about 80% of the sunlight that hits it straight through, where it warms floors and furniture. Low afternoon sun through glass is the quickest way to overheat a room.",
+  "fix": "Shade from outside, or use low-e glass or solar film."
+ },
+ "shutter": {
+  "name": "Roller shutter",
+  "vn": "Cửa cuốn",
+  "cat": "Doors",
+  "type": "Steel slat roller shutter, shown rolled up",
+  "color": "#7b8288",
+  "abs": 0.65,
+  "layers": [
+   "Steel slats"
+  ],
+  "u": "—",
+  "lag": "minutes",
+  "heat": "When the café closes, the shutters close the two biggest openings in the house, so warm air has no low inlet at night.",
+  "fix": "Perforated or louvred shutters let air in while locked."
+ },
+ "door": {
+  "name": "Solid door",
+  "vn": "Cửa gỗ",
+  "cat": "Doors",
+  "type": "Solid timber or steel door",
+  "color": "#8a5a35",
+  "abs": 0.65,
+  "layers": [
+   "Timber or steel, about 40 mm"
+  ],
+  "u": "about 2.5 W/m²K",
+  "lag": "minutes",
+  "heat": "A closed solid door blocks sun and air. Open, it lets air through like any other opening.",
+  "fix": "—"
+ },
+ "column": {
+  "name": "Columns",
+  "vn": "Cột bê tông",
+  "cat": "Structure",
+  "type": "Reinforced concrete, about 220 × 220 mm",
+  "color": "#b4ada3",
+  "abs": 0.6,
+  "layers": [
+   "Reinforced concrete"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "They carry the upper floors where the café is open on two sides.",
+  "fix": "—"
+ },
+ "floorSlab": {
+  "name": "Floor slabs",
+  "vn": "Sàn bê tông cốt thép",
+  "cat": "Floors",
+  "type": "Reinforced concrete with tiles",
+  "color": "#cbc4b8",
+  "abs": 0.6,
+  "layers": [
+   "Tile, 10 mm",
+   "Screed, 30 mm",
+   "Reinforced concrete, 120 mm",
+   "Ceiling plaster"
+  ],
+  "u": "—",
+  "lag": "about 4 hours",
+  "heat": "Thermal mass: the slabs store heat that came in by day and give it back at night, unless cooler night air can wash over them.",
+  "fix": "Open low and high openings together after sunset."
+ },
+ "groundSlab": {
+  "name": "Ground floor slab",
+  "vn": "Nền tầng trệt",
+  "cat": "Floors",
+  "type": "Concrete on compacted fill",
+  "color": "#cfc6b6",
+  "abs": 0.6,
+  "layers": [
+   "Tile",
+   "Concrete, 100 mm",
+   "Sand fill"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "It sits on the earth, which changes little between day and night, so the ground floor is usually the coolest.",
+  "fix": "—"
+ },
+ "finish": {
+  "name": "Floor finish",
+  "vn": "Lớp lát sàn",
+  "cat": "Floors",
+  "type": "Tiles or wood, by room",
+  "color": "#d8cdb8",
+  "abs": 0.6,
+  "layers": [
+   "Tile or laminate"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "Colours show which room is which.",
+  "fix": "—"
+ },
+ "stair": {
+  "name": "Stairs",
+  "vn": "Cầu thang",
+  "cat": "Circulation",
+  "type": "Spiral stair to floor 2, L-shaped stair to floor 3",
+  "color": "#8b7a6a",
+  "abs": 0.6,
+  "layers": [
+   "Treads, stone or wood",
+   "Steel or concrete"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "Stairs join the floors into one tall air path. Warm air rises up them, so the study and the top of the stair collect the hottest air unless there is a high opening to let it out.",
+  "fix": "A high window or vent near the top of the L stair, opened at night."
+ },
+ "neighbour": {
+  "name": "Neighbouring houses",
+  "vn": "Nhà lân cận",
+  "cat": "Context",
+  "type": "Simplified blocks",
+  "color": "#d2cec8",
+  "abs": 0.6,
+  "layers": [
+   "Not modelled in detail"
+  ],
+  "u": "—",
+  "lag": "—",
+  "heat": "They shade the shared wall and, if built behind the house, the back wall.",
+  "fix": "Untick Neighbours to see the walls without their shade."
+ }
+}

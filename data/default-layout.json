@@ -1,0 +1,1484 @@
+{
+ "v": 2,
+ "site": {
+  "lotWidth": 5,
+  "lotDepth": 20,
+  "frontBearing": 107,
+  "sideBearing": 211,
+  "sideRoad": "left",
+  "sunFrom": "front",
+  "behind": "house",
+  "nbStoreys": 3,
+  "m": {}
+ },
+ "storeys": [
+  {
+   "name": "Ground floor",
+   "h": 4,
+   "m": {}
+  },
+  {
+   "name": "Floor 2",
+   "h": 3.4,
+   "m": {}
+  },
+  {
+   "name": "Floor 3",
+   "h": 3.2,
+   "m": {}
+  }
+ ],
+ "rooms": [
+  {
+   "id": "r1",
+   "f": 0,
+   "name": "Café",
+   "use": "cafe",
+   "x": 0,
+   "y": 0,
+   "w": 5,
+   "d": 10,
+   "walls": false,
+   "doors": [],
+   "m": {}
+  },
+  {
+   "id": "r2",
+   "f": 0,
+   "name": "Motorbike room",
+   "use": "parking",
+   "x": 0,
+   "y": 10,
+   "w": 5,
+   "d": 5,
+   "walls": true,
+   "doors": [
+    {
+     "e": "front",
+     "at": 1.2,
+     "w": 2.4
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r3",
+   "f": 0,
+   "name": "Room for rent",
+   "use": "rental",
+   "x": 0,
+   "y": 15,
+   "w": 5,
+   "d": 5,
+   "walls": true,
+   "doors": [
+    {
+     "e": "front",
+     "at": 3.6,
+     "w": 0.9
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r4",
+   "f": 1,
+   "name": "Living room",
+   "use": "living",
+   "x": 0,
+   "y": 0,
+   "w": 5,
+   "d": 4,
+   "walls": false,
+   "doors": [],
+   "m": {}
+  },
+  {
+   "id": "r5",
+   "f": 1,
+   "name": "Bedroom 1",
+   "use": "bedroom",
+   "x": 0,
+   "y": 4,
+   "w": 3.7,
+   "d": 4,
+   "walls": true,
+   "doors": [
+    {
+     "e": "road",
+     "at": 2.9,
+     "w": 0.8
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r6",
+   "f": 1,
+   "name": "Corridor",
+   "use": "corridor",
+   "x": 3.7,
+   "y": 4,
+   "w": 1.3,
+   "d": 11.5,
+   "walls": false,
+   "doors": [],
+   "m": {}
+  },
+  {
+   "id": "r7",
+   "f": 1,
+   "name": "Stair hall",
+   "use": "hall",
+   "x": 0,
+   "y": 8,
+   "w": 3.7,
+   "d": 2.4,
+   "walls": false,
+   "doors": [],
+   "m": {}
+  },
+  {
+   "id": "r8",
+   "f": 1,
+   "name": "Bedroom 2",
+   "use": "bedroom",
+   "x": 0,
+   "y": 10.4,
+   "w": 3.7,
+   "d": 5.1,
+   "walls": true,
+   "doors": [
+    {
+     "e": "road",
+     "at": 0.4,
+     "w": 0.8
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r9",
+   "f": 1,
+   "name": "Kitchen",
+   "use": "kitchen",
+   "x": 0,
+   "y": 15.5,
+   "w": 5,
+   "d": 4.5,
+   "walls": true,
+   "doors": [
+    {
+     "e": "front",
+     "at": 3.8,
+     "w": 1.1
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r10",
+   "f": 1,
+   "name": "Bathroom",
+   "use": "bath",
+   "x": 0.95,
+   "y": 17.4,
+   "w": 1.85,
+   "d": 2.4,
+   "walls": true,
+   "doors": [
+    {
+     "e": "front",
+     "at": 0.5,
+     "w": 0.7
+    }
+   ],
+   "m": {}
+  },
+  {
+   "id": "r11",
+   "f": 2,
+   "name": "Rooftop garden",
+   "use": "terrace",
+   "x": 0,
+   "y": 0,
+   "w": 5,
+   "d": 11.4,
+   "walls": false,
+   "doors": [],
+   "m": {}
+  },
+  {
+   "id": "r12",
+   "f": 2,
+   "name": "Study / work room",
+   "use": "study",
+   "x": 0,
+   "y": 11.4,
+   "w": 5,
+   "d": 8.6,
+   "walls": true,
+   "doors": [
+    {
+     "e": "front",
+     "at": 1.4,
+     "w": 2,
+     "glass": true
+    }
+   ],
+   "m": {}
+  }
+ ],
+ "openings": [
+  {
+   "id": "o1",
+   "f": 0,
+   "wall": "front",
+   "from": 0,
+   "to": 5,
+   "sill": 0,
+   "top": 3.6,
+   "type": "open",
+   "m": {}
+  },
+  {
+   "id": "o2",
+   "f": 0,
+   "wall": "road",
+   "from": 0,
+   "to": 10,
+   "sill": 0,
+   "top": 3.6,
+   "type": "open",
+   "m": {}
+  },
+  {
+   "id": "o3",
+   "f": 0,
+   "wall": "road",
+   "from": 16.4,
+   "to": 18.2,
+   "sill": 1.1,
+   "top": 2.3,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o4",
+   "f": 0,
+   "wall": "back",
+   "from": 1.5,
+   "to": 3.5,
+   "sill": 1.2,
+   "top": 2.3,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o5",
+   "f": 1,
+   "wall": "front",
+   "from": 0.6,
+   "to": 4.4,
+   "sill": 0,
+   "top": 2.6,
+   "type": "glass",
+   "m": {}
+  },
+  {
+   "id": "o6",
+   "f": 1,
+   "wall": "road",
+   "from": 1.2,
+   "to": 3,
+   "sill": 0.9,
+   "top": 2.3,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o7",
+   "f": 1,
+   "wall": "road",
+   "from": 5,
+   "to": 6.2,
+   "sill": 1,
+   "top": 2.2,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o8",
+   "f": 1,
+   "wall": "road",
+   "from": 11.6,
+   "to": 12.8,
+   "sill": 1,
+   "top": 2.2,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o9",
+   "f": 1,
+   "wall": "road",
+   "from": 16.4,
+   "to": 18.2,
+   "sill": 1.1,
+   "top": 2.2,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o10",
+   "f": 1,
+   "wall": "back",
+   "from": 3.2,
+   "to": 4.6,
+   "sill": 1.1,
+   "top": 2.2,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o11",
+   "f": 2,
+   "wall": "road",
+   "from": 13.2,
+   "to": 15.6,
+   "sill": 0.9,
+   "top": 2.3,
+   "type": "window",
+   "m": {}
+  },
+  {
+   "id": "o12",
+   "f": 2,
+   "wall": "back",
+   "from": 1.8,
+   "to": 3.6,
+   "sill": 1,
+   "top": 2.2,
+   "type": "window",
+   "m": {}
+  }
+ ],
+ "stairs": [
+  {
+   "id": "s1",
+   "f": 0,
+   "type": "spiral",
+   "x": 0.3,
+   "y": 8,
+   "w": 1.9,
+   "d": 1.9,
+   "turn": 330,
+   "m": {}
+  },
+  {
+   "id": "s2",
+   "f": 1,
+   "type": "L",
+   "x": 0,
+   "y": 15.6,
+   "w": 2.8,
+   "d": 4.2,
+   "wd": 0.95,
+   "turn": "road",
+   "m": {}
+  }
+ ],
+ "furn": [
+  {
+   "id": "u1",
+   "f": 0,
+   "k": "cafeCounter",
+   "x": 1.3,
+   "y": 4.6,
+   "rot": 90
+  },
+  {
+   "id": "u2",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 2.6,
+   "y": 1.2,
+   "rot": 0
+  },
+  {
+   "id": "u3",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 4.1,
+   "y": 1.2,
+   "rot": 0
+  },
+  {
+   "id": "u4",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 2.6,
+   "y": 3.2,
+   "rot": 0
+  },
+  {
+   "id": "u5",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 4.1,
+   "y": 3.2,
+   "rot": 0
+  },
+  {
+   "id": "u6",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 4.1,
+   "y": 5.2,
+   "rot": 0
+  },
+  {
+   "id": "u7",
+   "f": 0,
+   "k": "cafeTable",
+   "x": 4.1,
+   "y": 7.2,
+   "rot": 0
+  },
+  {
+   "id": "u8",
+   "f": 0,
+   "k": "plant",
+   "x": 4.65,
+   "y": 9.6,
+   "rot": 0
+  },
+  {
+   "id": "u9",
+   "f": 0,
+   "k": "plant",
+   "x": 0.4,
+   "y": 0.4,
+   "rot": 0
+  },
+  {
+   "id": "u10",
+   "f": 0,
+   "k": "motorbike",
+   "x": 2.3,
+   "y": 11.2,
+   "rot": 0
+  },
+  {
+   "id": "u11",
+   "f": 0,
+   "k": "motorbike",
+   "x": 2.3,
+   "y": 12.4,
+   "rot": 0
+  },
+  {
+   "id": "u12",
+   "f": 0,
+   "k": "motorbike",
+   "x": 2.3,
+   "y": 13.6,
+   "rot": 0
+  },
+  {
+   "id": "u13",
+   "f": 0,
+   "k": "bedDouble",
+   "x": 1.2,
+   "y": 18.85,
+   "rot": 180
+  },
+  {
+   "id": "u14",
+   "f": 0,
+   "k": "wardrobe",
+   "x": 4.1,
+   "y": 19.45,
+   "rot": 180
+  },
+  {
+   "id": "u15",
+   "f": 0,
+   "k": "desk",
+   "x": 4.45,
+   "y": 16.6,
+   "rot": 90
+  },
+  {
+   "id": "u16",
+   "f": 0,
+   "k": "chair",
+   "x": 3.9,
+   "y": 16.6,
+   "rot": -90
+  },
+  {
+   "id": "u17",
+   "f": 1,
+   "k": "sofa",
+   "x": 2.3,
+   "y": 3.25,
+   "rot": 180
+  },
+  {
+   "id": "u18",
+   "f": 1,
+   "k": "coffeeTable",
+   "x": 2.3,
+   "y": 2.2,
+   "rot": 0
+  },
+  {
+   "id": "u19",
+   "f": 1,
+   "k": "tvUnit",
+   "x": 2.3,
+   "y": 0.45,
+   "rot": 0
+  },
+  {
+   "id": "u20",
+   "f": 1,
+   "k": "rug",
+   "x": 2.3,
+   "y": 2.25,
+   "rot": 0
+  },
+  {
+   "id": "u21",
+   "f": 1,
+   "k": "bookshelf",
+   "x": 0.28,
+   "y": 1.8,
+   "rot": -90
+  },
+  {
+   "id": "u22",
+   "f": 1,
+   "k": "plant",
+   "x": 4.6,
+   "y": 0.6,
+   "rot": 0
+  },
+  {
+   "id": "u23",
+   "f": 1,
+   "k": "bedDouble",
+   "x": 1.15,
+   "y": 6.3,
+   "rot": -90
+  },
+  {
+   "id": "u24",
+   "f": 1,
+   "k": "wardrobe",
+   "x": 2.9,
+   "y": 4.45,
+   "rot": 0
+  },
+  {
+   "id": "u25",
+   "f": 1,
+   "k": "bedside",
+   "x": 0.35,
+   "y": 4.4,
+   "rot": 0
+  },
+  {
+   "id": "u26",
+   "f": 1,
+   "k": "bedDouble",
+   "x": 1.15,
+   "y": 12.6,
+   "rot": -90
+  },
+  {
+   "id": "u27",
+   "f": 1,
+   "k": "wardrobe",
+   "x": 2.9,
+   "y": 15.05,
+   "rot": 180
+  },
+  {
+   "id": "u28",
+   "f": 1,
+   "k": "bedside",
+   "x": 0.35,
+   "y": 14,
+   "rot": 0
+  },
+  {
+   "id": "u29",
+   "f": 1,
+   "k": "bookshelf",
+   "x": 3.3,
+   "y": 11.4,
+   "rot": 90
+  },
+  {
+   "id": "u30",
+   "f": 1,
+   "k": "kitchenCounter",
+   "x": 4.48,
+   "y": 18.3,
+   "rot": 90
+  },
+  {
+   "id": "u31",
+   "f": 1,
+   "k": "fridge",
+   "x": 4.42,
+   "y": 16.2,
+   "rot": 90
+  },
+  {
+   "id": "u32",
+   "f": 1,
+   "k": "dining",
+   "x": 3.35,
+   "y": 16.45,
+   "rot": 90
+  },
+  {
+   "id": "u33",
+   "f": 1,
+   "k": "wc",
+   "x": 2.45,
+   "y": 19.4,
+   "rot": 180
+  },
+  {
+   "id": "u34",
+   "f": 1,
+   "k": "basin",
+   "x": 2.5,
+   "y": 18.1,
+   "rot": 90
+  },
+  {
+   "id": "u35",
+   "f": 1,
+   "k": "showerTray",
+   "x": 1.45,
+   "y": 19.3,
+   "rot": 0
+  },
+  {
+   "id": "u36",
+   "f": 2,
+   "k": "desk",
+   "x": 0.42,
+   "y": 13,
+   "rot": -90
+  },
+  {
+   "id": "u37",
+   "f": 2,
+   "k": "chair",
+   "x": 0.98,
+   "y": 13,
+   "rot": 90
+  },
+  {
+   "id": "u38",
+   "f": 2,
+   "k": "desk",
+   "x": 4.48,
+   "y": 16.6,
+   "rot": 90
+  },
+  {
+   "id": "u39",
+   "f": 2,
+   "k": "chair",
+   "x": 3.95,
+   "y": 16.6,
+   "rot": -90
+  },
+  {
+   "id": "u40",
+   "f": 2,
+   "k": "bookshelf",
+   "x": 0.27,
+   "y": 14.6,
+   "rot": -90
+  },
+  {
+   "id": "u41",
+   "f": 2,
+   "k": "bookshelf",
+   "x": 3.4,
+   "y": 19.62,
+   "rot": 180
+  },
+  {
+   "id": "u42",
+   "f": 2,
+   "k": "bookshelf",
+   "x": 4.32,
+   "y": 19.62,
+   "rot": 180
+  },
+  {
+   "id": "u43",
+   "f": 2,
+   "k": "armchair",
+   "x": 3.4,
+   "y": 12.2,
+   "rot": 180
+  },
+  {
+   "id": "u44",
+   "f": 2,
+   "k": "planter",
+   "x": 2.5,
+   "y": 0.35,
+   "rot": 0
+  },
+  {
+   "id": "u45",
+   "f": 2,
+   "k": "planter",
+   "x": 4.65,
+   "y": 2,
+   "rot": 90
+  },
+  {
+   "id": "u46",
+   "f": 2,
+   "k": "planter",
+   "x": 4.65,
+   "y": 5,
+   "rot": 90
+  },
+  {
+   "id": "u47",
+   "f": 2,
+   "k": "planter",
+   "x": 4.65,
+   "y": 8,
+   "rot": 90
+  },
+  {
+   "id": "u48",
+   "f": 2,
+   "k": "treePot",
+   "x": 0.5,
+   "y": 0.6,
+   "rot": 0
+  },
+  {
+   "id": "u49",
+   "f": 2,
+   "k": "treePot",
+   "x": 0.5,
+   "y": 10.6,
+   "rot": 0
+  },
+  {
+   "id": "u50",
+   "f": 2,
+   "k": "bench",
+   "x": 0.35,
+   "y": 5.5,
+   "rot": 90
+  },
+  {
+   "id": "u51",
+   "f": 2,
+   "k": "cafeTable",
+   "x": 1.25,
+   "y": 5.5,
+   "rot": 90
+  },
+  {
+   "id": "u52",
+   "f": 2,
+   "k": "plant",
+   "x": 4.5,
+   "y": 10.8,
+   "rot": 0
+  }
+ ],
+ "elec": {
+  "mainA": 40,
+  "circuits": [
+   {
+    "id": "C1",
+    "name": "Ground floor lights",
+    "A": 10,
+    "mm": 1.5,
+    "div": 0.9
+   },
+   {
+    "id": "C2",
+    "name": "Café sockets",
+    "A": 20,
+    "mm": 2.5,
+    "div": 0.5
+   },
+   {
+    "id": "C3",
+    "name": "Espresso machine",
+    "A": 20,
+    "mm": 2.5,
+    "div": 0.8
+   },
+   {
+    "id": "C4",
+    "name": "Bike room, rental room, pump",
+    "A": 16,
+    "mm": 2.5,
+    "div": 0.6
+   },
+   {
+    "id": "C5",
+    "name": "Lights, floors 2 and 3",
+    "A": 10,
+    "mm": 1.5,
+    "div": 0.9
+   },
+   {
+    "id": "C6",
+    "name": "Floor 2 sockets",
+    "A": 20,
+    "mm": 2.5,
+    "div": 0.4
+   },
+   {
+    "id": "C7",
+    "name": "Kitchen",
+    "A": 20,
+    "mm": 2.5,
+    "div": 0.6
+   },
+   {
+    "id": "C8",
+    "name": "Air conditioners",
+    "A": 20,
+    "mm": 2.5,
+    "div": 1
+   },
+   {
+    "id": "C9",
+    "name": "Water heater",
+    "A": 20,
+    "mm": 4,
+    "div": 1
+   },
+   {
+    "id": "C10",
+    "name": "Floor 3 sockets",
+    "A": 20,
+    "mm": 2.5,
+    "div": 0.5
+   }
+  ],
+  "pts": [
+   {
+    "id": "e1",
+    "f": 0,
+    "k": "meter",
+    "x": 5.06,
+    "y": 10.8,
+    "z": 2.2,
+    "c": "",
+    "W": 0,
+    "name": "Electricity meter"
+   },
+   {
+    "id": "e2",
+    "f": 0,
+    "k": "panel",
+    "x": 0.1,
+    "y": 11,
+    "z": 1.5,
+    "c": "",
+    "W": 0,
+    "name": "Breaker panel"
+   },
+   {
+    "id": "e3",
+    "f": 0,
+    "k": "light",
+    "x": 1.5,
+    "y": 2.5,
+    "c": "C1",
+    "W": 18
+   },
+   {
+    "id": "e4",
+    "f": 0,
+    "k": "light",
+    "x": 3.5,
+    "y": 2.5,
+    "c": "C1",
+    "W": 18
+   },
+   {
+    "id": "e5",
+    "f": 0,
+    "k": "light",
+    "x": 1.5,
+    "y": 6.5,
+    "c": "C1",
+    "W": 18
+   },
+   {
+    "id": "e6",
+    "f": 0,
+    "k": "light",
+    "x": 3.5,
+    "y": 6.5,
+    "c": "C1",
+    "W": 18
+   },
+   {
+    "id": "e7",
+    "f": 0,
+    "k": "fan",
+    "x": 2.5,
+    "y": 4.5,
+    "c": "C1",
+    "W": 65
+   },
+   {
+    "id": "e8",
+    "f": 0,
+    "k": "light",
+    "x": 2.5,
+    "y": 12.5,
+    "c": "C1",
+    "W": 18
+   },
+   {
+    "id": "e9",
+    "f": 0,
+    "k": "switch",
+    "x": 0.1,
+    "y": 7.6,
+    "c": "C1",
+    "W": 0
+   },
+   {
+    "id": "e10",
+    "f": 0,
+    "k": "switch",
+    "x": 0.1,
+    "y": 10.4,
+    "c": "C1",
+    "W": 0
+   },
+   {
+    "id": "e11",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 2,
+    "c": "C2",
+    "W": 200,
+    "name": "Café socket (fan, phone chargers)"
+   },
+   {
+    "id": "e12",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 3.6,
+    "z": 1.1,
+    "c": "C2",
+    "W": 350,
+    "name": "Counter socket (grinder, blender)"
+   },
+   {
+    "id": "e13",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 5.8,
+    "z": 1.1,
+    "c": "C3",
+    "W": 2200,
+    "name": "Espresso machine"
+   },
+   {
+    "id": "e14",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 8.8,
+    "c": "C2",
+    "W": 150,
+    "name": "Drinks fridge"
+   },
+   {
+    "id": "e15",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 13,
+    "c": "C4",
+    "W": 300,
+    "name": "Bike room socket (e-bike charging)"
+   },
+   {
+    "id": "e16",
+    "f": 0,
+    "k": "pump",
+    "x": 0.1,
+    "y": 14.3,
+    "c": "C4",
+    "W": 750,
+    "name": "Pump socket"
+   },
+   {
+    "id": "e17",
+    "f": 0,
+    "k": "light",
+    "x": 2.5,
+    "y": 17.5,
+    "c": "C4",
+    "W": 18
+   },
+   {
+    "id": "e18",
+    "f": 0,
+    "k": "switch",
+    "x": 3.45,
+    "y": 15.1,
+    "c": "C4",
+    "W": 0
+   },
+   {
+    "id": "e19",
+    "f": 0,
+    "k": "socket",
+    "x": 0.1,
+    "y": 17,
+    "c": "C4",
+    "W": 300,
+    "name": "Rental room socket"
+   },
+   {
+    "id": "e20",
+    "f": 0,
+    "k": "ac",
+    "x": 2.5,
+    "y": 19.8,
+    "c": "C8",
+    "W": 900,
+    "name": "Rental room air conditioner"
+   },
+   {
+    "id": "e21",
+    "f": 1,
+    "k": "light",
+    "x": 2.5,
+    "y": 2,
+    "c": "C5",
+    "W": 24
+   },
+   {
+    "id": "e22",
+    "f": 1,
+    "k": "light",
+    "x": 1.85,
+    "y": 6,
+    "c": "C5",
+    "W": 18
+   },
+   {
+    "id": "e23",
+    "f": 1,
+    "k": "light",
+    "x": 1.85,
+    "y": 13,
+    "c": "C5",
+    "W": 18
+   },
+   {
+    "id": "e24",
+    "f": 1,
+    "k": "light",
+    "x": 4.35,
+    "y": 6,
+    "c": "C5",
+    "W": 9
+   },
+   {
+    "id": "e25",
+    "f": 1,
+    "k": "light",
+    "x": 4.35,
+    "y": 12,
+    "c": "C5",
+    "W": 9
+   },
+   {
+    "id": "e26",
+    "f": 1,
+    "k": "light",
+    "x": 1.8,
+    "y": 9.2,
+    "c": "C5",
+    "W": 9
+   },
+   {
+    "id": "e27",
+    "f": 1,
+    "k": "light",
+    "x": 3.6,
+    "y": 17.8,
+    "c": "C5",
+    "W": 24
+   },
+   {
+    "id": "e28",
+    "f": 1,
+    "k": "light",
+    "x": 1.9,
+    "y": 18.6,
+    "c": "C5",
+    "W": 9
+   },
+   {
+    "id": "e29",
+    "f": 1,
+    "k": "switch",
+    "x": 3.6,
+    "y": 7.95,
+    "c": "C5",
+    "W": 0
+   },
+   {
+    "id": "e30",
+    "f": 1,
+    "k": "switch",
+    "x": 3.6,
+    "y": 10.5,
+    "c": "C5",
+    "W": 0
+   },
+   {
+    "id": "e31",
+    "f": 1,
+    "k": "switch",
+    "x": 4.9,
+    "y": 15.6,
+    "c": "C5",
+    "W": 0
+   },
+   {
+    "id": "e32",
+    "f": 1,
+    "k": "socket",
+    "x": 2.3,
+    "y": 0.1,
+    "c": "C6",
+    "W": 150,
+    "name": "TV socket"
+   },
+   {
+    "id": "e33",
+    "f": 1,
+    "k": "socket",
+    "x": 0.1,
+    "y": 3,
+    "c": "C6",
+    "W": 100
+   },
+   {
+    "id": "e34",
+    "f": 1,
+    "k": "socket",
+    "x": 0.1,
+    "y": 4.8,
+    "c": "C6",
+    "W": 100
+   },
+   {
+    "id": "e35",
+    "f": 1,
+    "k": "socket",
+    "x": 0.1,
+    "y": 14.4,
+    "c": "C6",
+    "W": 100
+   },
+   {
+    "id": "e36",
+    "f": 1,
+    "k": "socket",
+    "x": 4.9,
+    "y": 17.3,
+    "z": 1.1,
+    "c": "C7",
+    "W": 2000,
+    "name": "Induction hob"
+   },
+   {
+    "id": "e37",
+    "f": 1,
+    "k": "socket",
+    "x": 4.9,
+    "y": 19,
+    "z": 1.1,
+    "c": "C7",
+    "W": 1500,
+    "name": "Kettle and rice cooker"
+   },
+   {
+    "id": "e38",
+    "f": 1,
+    "k": "socket",
+    "x": 4.9,
+    "y": 15.9,
+    "c": "C7",
+    "W": 150,
+    "name": "Fridge"
+   },
+   {
+    "id": "e39",
+    "f": 1,
+    "k": "ac",
+    "x": 0.1,
+    "y": 6,
+    "c": "C8",
+    "W": 900,
+    "name": "Bedroom 1 air conditioner"
+   },
+   {
+    "id": "e40",
+    "f": 1,
+    "k": "ac",
+    "x": 0.1,
+    "y": 12.9,
+    "c": "C8",
+    "W": 900,
+    "name": "Bedroom 2 air conditioner"
+   },
+   {
+    "id": "e41",
+    "f": 1,
+    "k": "heater",
+    "x": 1,
+    "y": 19.7,
+    "c": "C9",
+    "W": 4500,
+    "name": "Shower water heater"
+   },
+   {
+    "id": "e42",
+    "f": 2,
+    "k": "light",
+    "x": 1.5,
+    "y": 13.8,
+    "c": "C5",
+    "W": 18
+   },
+   {
+    "id": "e43",
+    "f": 2,
+    "k": "light",
+    "x": 3.6,
+    "y": 13.8,
+    "c": "C5",
+    "W": 18
+   },
+   {
+    "id": "e44",
+    "f": 2,
+    "k": "light",
+    "x": 3.6,
+    "y": 17.4,
+    "c": "C5",
+    "W": 18
+   },
+   {
+    "id": "e45",
+    "f": 2,
+    "k": "switch",
+    "x": 3.55,
+    "y": 11.5,
+    "c": "C5",
+    "W": 0
+   },
+   {
+    "id": "e46",
+    "f": 2,
+    "k": "socket",
+    "x": 0.1,
+    "y": 13.6,
+    "c": "C10",
+    "W": 250,
+    "name": "Computer"
+   },
+   {
+    "id": "e47",
+    "f": 2,
+    "k": "socket",
+    "x": 4.9,
+    "y": 16,
+    "c": "C10",
+    "W": 250,
+    "name": "Computer"
+   },
+   {
+    "id": "e48",
+    "f": 2,
+    "k": "socket",
+    "x": 0.1,
+    "y": 18,
+    "c": "C10",
+    "W": 100
+   },
+   {
+    "id": "e49",
+    "f": 2,
+    "k": "ac",
+    "x": 0.1,
+    "y": 16.6,
+    "c": "C8",
+    "W": 1200,
+    "name": "Study air conditioner"
+   },
+   {
+    "id": "e50",
+    "f": 2,
+    "k": "fan",
+    "x": 2.5,
+    "y": 16,
+    "c": "C5",
+    "W": 65
+   }
+  ]
+ },
+ "water": {
+  "mainsBar": 1,
+  "people": 5,
+  "riserX": 0.15,
+  "riserY": 15.42,
+  "stackX": 1.1,
+  "stackY": 19.75,
+  "mainD": 25,
+  "branchD": 20,
+  "pumpHead": 30,
+  "pumpLps": 0.5,
+  "pts": [
+   {
+    "id": "w1",
+    "f": 0,
+    "k": "mains",
+    "x": 4.7,
+    "y": 10.7,
+    "name": "City water meter"
+   },
+   {
+    "id": "w2",
+    "f": 0,
+    "k": "pump",
+    "x": 0.4,
+    "y": 14.5,
+    "name": "Booster pump"
+   },
+   {
+    "id": "w3",
+    "f": 3,
+    "k": "tank",
+    "x": 2.6,
+    "y": 16.6,
+    "cap": 1500,
+    "stand": 0.8,
+    "name": "Roof water tank"
+   },
+   {
+    "id": "w4",
+    "f": 0,
+    "k": "sink",
+    "x": 1.3,
+    "y": 5.4,
+    "z": 1.05,
+    "name": "Café bar sink"
+   },
+   {
+    "id": "w5",
+    "f": 0,
+    "k": "drain",
+    "x": 1,
+    "y": 5.6,
+    "name": "Café floor drain"
+   },
+   {
+    "id": "w6",
+    "f": 0,
+    "k": "tap",
+    "x": 0.15,
+    "y": 13.6,
+    "name": "Tap for washing bikes"
+   },
+   {
+    "id": "w7",
+    "f": 1,
+    "k": "sink",
+    "x": 4.5,
+    "y": 17.7,
+    "name": "Kitchen sink"
+   },
+   {
+    "id": "w8",
+    "f": 1,
+    "k": "basin",
+    "x": 2.5,
+    "y": 18.1,
+    "name": "Bathroom basin"
+   },
+   {
+    "id": "w9",
+    "f": 1,
+    "k": "wc",
+    "x": 2.45,
+    "y": 19.7,
+    "name": "Toilet"
+   },
+   {
+    "id": "w10",
+    "f": 1,
+    "k": "shower",
+    "x": 1.45,
+    "y": 19.68,
+    "heated": true,
+    "name": "Shower"
+   },
+   {
+    "id": "w11",
+    "f": 1,
+    "k": "drain",
+    "x": 1.6,
+    "y": 18.6,
+    "name": "Bathroom floor drain"
+   },
+   {
+    "id": "w12",
+    "f": 2,
+    "k": "tap",
+    "x": 4.8,
+    "y": 10.9,
+    "name": "Garden tap"
+   },
+   {
+    "id": "w13",
+    "f": 2,
+    "k": "drain",
+    "x": 2.5,
+    "y": 6,
+    "name": "Terrace drain"
+   }
+  ]
+ }
+}
